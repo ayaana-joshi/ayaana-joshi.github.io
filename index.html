@@ -3,15 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayaana Joshi</title>
-<meta name="description" content="Ayaana Joshi is a junior at Greenhill School in Addison, Texas, interested in AI and science research, and a varsity pole vaulter and field hockey player.">
+<title>Ayaana Tiwari Joshi</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef2f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101b1f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ayaana Tiwari Joshi">
+<meta property="og:description" content="Junior at Greenhill School combining engineering, artificial intelligence and filmmaking.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230d6666%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2740%27 font-family=%27Arial%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27white%27%3EA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Ayaana Tiwari Joshi is a junior at Greenhill School combining engineering, artificial intelligence and filmmaking.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #eef2f1;
-  --surface: #e1ebe8;
   --ink: #17262b;
   --muted: #54686d;
   --accent: #0d6666;
@@ -22,7 +28,6 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #101b1f;
-    --surface: #192a2f;
     --ink: #e6efee;
     --muted: #9bb0b3;
     --accent: #6fd1c8;
@@ -43,7 +48,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
 .layout {
-  max-width: 68rem;
+  max-width: 70rem;
   margin: 0 auto;
   padding: 0 1.5rem;
   display: grid;
@@ -59,8 +64,8 @@ header.side {
 h1 {
   font-family: var(--head);
   font-weight: 700;
-  font-size: clamp(2.6rem, 6vw, 3.6rem);
-  line-height: 1;
+  font-size: clamp(2.3rem, 5vw, 3.1rem);
+  line-height: 1.02;
   letter-spacing: -0.03em;
   margin: 0 0 1rem;
 }
@@ -77,7 +82,7 @@ nav a {
 nav a:hover { color: var(--accent); text-decoration: underline; }
 
 main { padding: 4rem 0 5rem; }
-section { margin: 0 0 4rem; }
+section { margin: 0 0 4rem; scroll-margin-top: 1.5rem; }
 h2 {
   font-family: var(--head);
   font-weight: 700;
@@ -87,7 +92,7 @@ h2 {
   padding-bottom: .6rem;
   border-bottom: 2px solid var(--ink);
 }
-.intro { font-size: 1.35rem; line-height: 1.55; max-width: 36rem; margin: 0 0 4rem; }
+.intro { font-size: 1.35rem; line-height: 1.55; max-width: 38rem; margin: 0 0 4rem; }
 
 .row {
   display: grid;
@@ -97,16 +102,45 @@ h2 {
   border-bottom: 1px solid var(--rule);
 }
 .when { font-family: var(--head); font-weight: 500; font-size: .95rem; color: var(--accent); padding-top: .2rem; }
-.row h3 { font-family: var(--head); font-weight: 700; font-size: 1.15rem; margin: 0 0 .15rem; letter-spacing: -0.01em; }
-.row p { margin: 0; color: var(--muted); max-width: 38rem; }
+.row h3 { font-family: var(--head); font-weight: 700; font-size: 1.15rem; margin: 0 0 .25rem; letter-spacing: -0.01em; }
+.row p { margin: 0 0 .5rem; color: var(--muted); max-width: 40rem; }
+.row p:last-child { margin-bottom: 0; }
+.row ul { margin: 0; padding-left: 1.1rem; color: var(--muted); max-width: 40rem; }
+.row li { margin-bottom: .35rem; }
+.links { font-family: var(--head); font-weight: 500; font-size: .95rem; }
 
-.courses { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; }
+.courses { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem 2rem; }
 .courses h3 { font-family: var(--head); font-size: 1rem; margin: 0 0 .5rem; }
 .courses ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
-.courses .note { margin: .5rem 0 0; font-size: .95rem; color: var(--muted); }
+
+.skills dt { font-family: var(--head); font-weight: 700; margin-top: 1rem; }
+.skills dd { margin: .15rem 0 0; color: var(--muted); max-width: 40rem; }
 
 .contact a { font-family: var(--head); font-weight: 700; font-size: 1.4rem; }
 footer { padding: 0 0 3rem; color: var(--muted); font-size: .9rem; }
+
+
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .6rem 1rem; z-index: 10; font-family: var(--head); }
+.skip:focus { left: 1rem; top: 1rem; }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+nav a[aria-current="true"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
+.start { margin: -2rem 0 4rem; max-width: 38rem; }
+.start p { margin: 0 0 .5rem; color: var(--muted); font-size: 1rem; }
+.start ul { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--accent); }
+.start li { padding: .3rem 0 .3rem 1rem; }
+.start a { font-family: var(--head); font-weight: 500; color: var(--ink); text-decoration-color: var(--accent); }
+.start a:hover { color: var(--accent); }
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .layout { display: block; max-width: none; padding: 0; }
+  header.side { position: static; padding: 0 0 1rem; }
+  header.side nav, .start, .skip { display: none; }
+  main { padding: 0; }
+  section { margin-bottom: 1.5rem; break-inside: avoid-page; }
+  .row { break-inside: avoid; }
+  a { color: #000; }
+}
 
 @media (max-width: 52rem) {
   .layout { display: block; }
@@ -124,60 +158,172 @@ footer { padding: 0 0 3rem; color: var(--muted); font-size: .9rem; }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="layout">
   <header class="side">
-    <h1>Ayaana Joshi</h1>
+    <h1>Ayaana Tiwari Joshi</h1>
     <p class="tag">Greenhill School<br>Addison, Texas<br>Class of 2028</p>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#programs">Programs and research</a></li>
+        <li><a href="#programs">Programs and projects</a></li>
+        <li><a href="#film">Film and VFX</a></li>
+        <li><a href="#leadership">Leadership and activities</a></li>
         <li><a href="#athletics">Athletics</a></li>
+        <li><a href="#honors">Honors and competitions</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#coursework">Coursework</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <p class="intro">I'm a junior at Greenhill School interested in AI and science research. Outside the classroom, I compete in pole vault and field hockey.</p>
+  <main id="main">
+    <p class="intro">I’m a junior at Greenhill School who combines engineering, artificial intelligence and filmmaking. I designed a modular garment for people experiencing homelessness, direct VFX and short films, and give AI literacy talks to the Upper School. I also play varsity field hockey and pole vault.</p>
+
+    <nav class="start" aria-label="Highlights">
+      <p>Start here</p>
+      <ul>
+        <li><a href="#garment">An award-winning wearable for people experiencing homelessness</a></li>
+        <li><a href="#combined">&ldquo;Combined,&rdquo; a short film screened at the Nasher Sculpture Center</a></li>
+        <li><a href="#ai-talks">AI literacy talks to the Upper School</a></li>
+      </ul>
+    </nav>
 
     <section id="programs">
-      <h2>Programs and research</h2>
-      <div class="row">
+      <h2>Programs and projects</h2>
+      <div class="row" id="garment">
         <div class="when">Summer 2026</div>
         <div>
-          <h3><a href="2026%20BWSI%20Project%20-%20Modulo.pdf">Beaver Works Summer Institute</a></h3>
-          <p>Completed the program and received the Bob Berman Award.</p>
-          <p>Project: <a href="2026%20BWSI%20Project%20-%20Modulo.pdf">Modulo</a>.</p>
+          <h3>Beaver Works Summer Institute: E-Textiles &amp; Wearable Technology</h3>
+          <p>Won the Dr. Bob Berman Disruptive Innovation Award, chosen by three instructors and four teaching assistants.</p>
+          <p>Designed a first-version modular garment for people experiencing homelessness that turns from a jacket into a bag. It has heating pads for warmth, layered fabrics chosen with care, and solar panels along the sleeves to power the electronics.</p>
+          <p>Used the Design-Thinking process, drawing on peer-reviewed research and interviews to understand the problem before designing anything.</p>
         </div>
       </div>
       <div class="row">
+        <div class="when">Spring 2026</div>
+        <div>
+          <h3>University of Pennsylvania Social Innovator’s Program</h3>
+          <p>Shaped and formally proposed a plan to bring the Greenhill Improv Troupe’s performances to senior centers and schools, supporting the nonprofit mission of Stomping Grounds to connect the community through improv.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2024 to 2026</div>
+        <div>
+          <h3>The Illes Foods Project (Automation and Robotics class)</h3>
+          <p>Worked with Illes Foods, a food packaging company in Addison, Texas, to help automate a tiring job, counting packets by hand on a conveyor belt, while keeping the worker involved with the machine.</p>
+          <p>In Grade 10, became a class leader: guided groups on field trips to take measurements at the Illes Foods warehouse and taught classmates the skills learned in Grade 9. In Grade 9, was one of four students (with three seniors) on the automation side of the project.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Summer 2025</div>
+        <div>
+          <h3>Tufts University: Engineering with Artificial Intelligence</h3>
+          <p>Two-week residential course. Gained hands-on experience with AI in Python, learned to explain data sets, and discussed AI ethics.</p>
+          <p>Built “Jarvis,” a popsicle-stick robotic arm you control with your voice, plus a hardware model to go with the software. Presented it with a live demo and a film.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">In progress</div>
+        <div>
+          <h3>Projects under incubation</h3>
+          <ul>
+            <li>A tripod rail for the Braccio robotic arm.</li>
+            <li><em>Wandering through lone sea breakers</em>, a planned podcast, blog and collection of notes on AI, philosophy and ethics, so everyone can join the conversation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="film">
+      <h2>Film and VFX</h2>
+      <div class="row">
+        <div class="when">2026 to 2027</div>
+        <div>
+          <h3>“Bonds Under Pressure”</h3>
+          <p>Director. My first VFX and CGI film, shot with actors on a green screen, with backgrounds built in Blender. Four crew members on a cramped military submarine slowly edge toward mutiny.</p>
+        </div>
+      </div>
+      <div class="row" id="combined">
+        <div class="when">2025 to 2026</div>
+        <div>
+          <h3>“Combined”</h3>
+          <p>Director. A film inspired by Robert Rauschenberg’s “combine” pieces. It screened at the Nasher Sculpture Center in Dallas as part of its Rauschenberg centennial exhibition and received an award nomination at the Yotie Film Festival.</p>
+          <p class="links"><a href="https://www.youtube.com/watch?v=V-ZrP5NQZWg">Watch &ldquo;Combined&rdquo; on YouTube</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2025 to 2026</div>
+        <div>
+          <h3>“Suds”</h3>
+          <p>Director. A little girl turns bathtime into an adventure with a cup and her imagination. Screened at the UNT Media Arts Film Festival and the Funfest International Video Festival (Madeira Island).</p>
+          <p class="links"><a href="https://youtu.be/XWbs4j3K9sc">Watch &ldquo;Suds&rdquo; on YouTube</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Middle school</div>
+        <div>
+          <h3>Earlier films</h3>
+          <p>“Who’s in the Marsh?” (commentary on privilege and deprivation) and “Clueless Killer” (a dark comedy about interrogating murder suspects) were group films from the Greenhill Video Production summer program in 2024. “Double Trouble” (a dark comedy about two rival killers) was my first Middle School Video Production film.</p>
+          <p class="links"><a href="https://vimeo.com/958541582">Who’s in the Marsh?</a> &nbsp;|&nbsp; <a href="https://vimeo.com/954920060">Clueless Killer</a> &nbsp;|&nbsp; <a href="https://vimeo.com/943628645">Double Trouble</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership and activities</h2>
+      <div class="row">
+        <div class="when">2026 to 2027</div>
+        <div>
+          <h3>Member, Nasher Youth Advisory Board</h3>
+        </div>
+      </div>
+      <div class="row" id="ai-talks">
         <div class="when">2026 to present</div>
         <div>
-          <h3>Greenhill AI Board</h3>
-          <p>Member since the start of 11th grade.</p>
+          <h3>Member, Greenhill Artificial Intelligence Research Group</h3>
+          <p>Gave two talks at Upper School assemblies in the group’s monthly AI literacy series, on how AI works, its ethics, and how people can be informed change-makers.</p>
+          <p>Conducted research using the Design-Thinking process, including student interviews and a review of current sources and news.</p>
         </div>
       </div>
       <div class="row">
-        <div class="when">Summer 2025</div>
+        <div class="when">2025 to present</div>
         <div>
-          <h3><a href="2025%20UPenn%20SIP%20Project%20-%20Improv%20Troupe.pdf">UPenn SIP - Improv Troupe</a></h3>
-          <p>UPenn Summer Institute for the Gifted project.</p>
+          <h3>Upper School Activities Board and Student Council</h3>
+          <p>Help plan school-wide events like Homecoming and Winter Formal spirit weeks and dances, and work on making student life better as a phone-free school.</p>
         </div>
       </div>
       <div class="row">
-        <div class="when">Summer 2025</div>
+        <div class="when">2024 to present</div>
         <div>
-          <h3><a href="2025%20Greenhill%20Honors%20Automation%20-%20Illes%20Project.pdf">Greenhill Honors Automation - Illes Project</a></h3>
-          <p>Greenhill Honors Automation project.</p>
+          <h3>Member, Greenhill Improv Troupe</h3>
+          <p>Earned a spot as a freshman, one of four chosen from twenty-one auditioners. The troupe performs seasonal shows at school and at the Stomping Grounds Comedy Theater.</p>
         </div>
       </div>
       <div class="row">
-        <div class="when">Summer 2025</div>
+        <div class="when">2024 to 2025</div>
         <div>
-          <h3><a href="2025%20Tufts%20-%20Project%20Jarvis.pdf">Tufts University AI course</a></h3>
-          <p>Two-week summer course on artificial intelligence, taken after 9th grade.</p>
-          <p>Project: <a href="2025%20Tufts%20-%20Project%20Jarvis.pdf">Project Jarvis</a>.</p>
+          <h3>Prismatic SPARK! Immersive Art Competition (Innovative Art Club)</h3>
+          <p>The club’s “under the sea” Atlantis installation was selected from twenty-two proposals by Dallas high schools and built on site. I designed and built a ceiling track that moves 3D-printed fish in a circular, school-like motion, adding automation that made the installation stand out.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2024 to 2025</div>
+        <div>
+          <h3>Member, Edaiya (student startup)</h3>
+          <p>Joined a senior’s startup to give high schoolers accessible college counseling through AI tools. Worked on UX design for the website and on the film team for the product promo. The project did not move forward, but it was a chance to learn Figma and why user interfaces matter.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Middle school</div>
+        <div>
+          <h3>Earlier leadership</h3>
+          <ul>
+            <li>Eclipse Day Lead on the Academics Board, running a school-wide party for the April 8, 2024 solar eclipse. The winning t-shirt from the design contest I ran was sold as official merchandise in the school store.</li>
+            <li>Founder and leader of Comic Club, the first club of its kind at Greenhill, where members made multi-episode comic series.</li>
+            <li>Layout Editor of the Middle School Literary Magazine, and Teacher Recruitment tour guide for new teachers.</li>
+            <li>FIRST Lego League Robotics.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -187,17 +333,75 @@ footer { padding: 0 0 3rem; color: var(--muted); font-size: .9rem; }
       <div class="row">
         <div class="when">2025 to present</div>
         <div>
-          <h3>Varsity pole vault, Greenhill</h3>
-          <p>Personal best of 7'. Represented Greenhill in SPC in 2026.</p>
+          <h3>Varsity pole vault</h3>
+          <p>Personal best of 7 feet. Competed for Greenhill at SPC in 2026 at the Awty International School in Houston, Texas.</p>
         </div>
       </div>
       <div class="row">
-        <div class="when">2024 to 2026</div>
+        <div class="when">2024 to present</div>
         <div>
-          <h3>Field hockey, Greenhill</h3>
-          <p>Center forward. Represented Greenhill in SPC.</p>
+          <h3>Varsity field hockey, center forward</h3>
+          <p>Earned a varsity spot as a freshman and played for Greenhill at the Southwest Preparatory Conference (SPC).</p>
         </div>
       </div>
+      <div class="row">
+        <div class="when">Middle school</div>
+        <div>
+          <h3>Athletic Leadership Awards</h3>
+          <p>Tennis (Grade 7), field hockey (Grade 8) and the high performance workout course (Grade 8).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="honors">
+      <h2>Honors and competitions</h2>
+      <div class="row">
+        <div class="when">2025 to 2026</div>
+        <div>
+          <h3>Grade 10 awards</h3>
+          <p>Science Excellence Award, English Book Award, and the Advanced Video Production (Fine Arts) Award, selected from fellow sophomores in the course.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2024 to 2025</div>
+        <div>
+          <h3>Grade 9 awards</h3>
+          <p>Outstanding Thespian Award after the fall musical <em>Mamma Mia!</em> and the spring play <em>The Crucible</em>. Magna Cum Laude on the National Latin Exam and the Pegasus National Mythology Exam.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2024</div>
+        <div>
+          <h3>Ronnie Freeman Award</h3>
+          <p>The top award for a Middle Schooler, given to eighth graders who demonstrate leadership in scholarship, citizenship and school life and commitment to the community.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2024 to 2025</div>
+        <div>
+          <h3>Junior Classical League, Texas State</h3>
+          <p>2nd in Illustrated Quote, 3rd in Cartoon, 4th in Dramatic Interpretation, 9th in Roman Life, and Cum Laude on the Pentathlon exam.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2022 to 2024</div>
+        <div>
+          <h3>Junior Classical League, middle school</h3>
+          <p>Nationals 2023: 1st in Cartoon and 3rd in Greeting Cards. Qualified for Nationals in 2022 with a 2nd place in Roman Life at Texas State, as one of two girls in my grade. Dallas Area, Grades 7 and 8: first places in Cartoons, Poster and Dramatic Interpretation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Technical</dt>
+        <dd>Python, AI integration, 3D modeling in Blender, 3D printing, robotics and mechanical and electrical systems, e-textiles and wearable technology.</dd>
+        <dt>Film and design</dt>
+        <dd>Directing, VFX and CGI, green-screen production, graphic and layout design, comics and mixed media art.</dd>
+        <dt>Research and communication</dt>
+        <dd>Design-Thinking process, interviews and source research, AI literacy presentations, improv and acting.</dd>
+      </dl>
     </section>
 
     <section id="coursework">
@@ -231,11 +435,29 @@ footer { padding: 0 0 3rem; color: var(--muted); font-size: .9rem; }
 
     <section id="contact" class="contact">
       <h2>Contact</h2>
-      <p><a href="mailto:ayaana.joshi@icloud.com">ayaana.joshi@icloud.com</a></p>
+      <p><a href="mailto:joshia28@greenhill.org">joshia28@greenhill.org</a></p>
     </section>
 
-    <footer>&copy; 2026 Ayaana Joshi</footer>
+    <footer>&copy; 2026 Ayaana Tiwari Joshi</footer>
   </main>
 </div>
+<script>
+(function () {
+  var links = document.querySelectorAll('header.side nav a');
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        links.forEach(function (a) { a.removeAttribute('aria-current'); });
+        var a = map[e.target.id];
+        if (a) a.setAttribute('aria-current', 'true');
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(function (sec) { io.observe(sec); });
+})();
+</script>
 </body>
 </html>
